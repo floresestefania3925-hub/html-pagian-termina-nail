@@ -1,0 +1,156 @@
+
+
+
+
+
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f4f6;
+      color: #333;
+    }
+
+    header {
+      background-color: #4e2733;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #8a4c63;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #4e2733;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .item {
+      background: white;
+      border-radius: 8px;
+      padding: 10px;
+      width: 200px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    button, .btn {
+      background-color: #8d6b6b;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    button:hover, .btn:hover {
+      background-color: #8a4c63;
+    }
+
+    footer {
+      background-color: #4e2733;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    header {
+  display: flex;          /* coloca elementos en fila */
+  align-items: center;    /* centra verticalmente */
+  gap: 15px;              /* espacio entre imagen y texto */
+}
+
+header .logo {
+  width: 120px;         
+  height: 120px;        /* mismo ancho y alto para que sea un círculo */
+  object-fit: cover;    /* mantiene proporción sin deformar */
+  border-radius: 50%;   /* esto lo hace redondo */
+}
+
+
+.formulario {
+   background-color: #5c2a3c;
+
+}
+
+footer.final {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 12px;
+}
+
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px; /* más pequeña */
+    box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+}
+
+.tarjeta img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.tarjeta h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.tarjeta p {
+    font-size: 12px;
+    color: #555;
+}
